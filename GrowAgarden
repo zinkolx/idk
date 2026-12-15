@@ -28,7 +28,7 @@ end
 local KANHA      = b("Q29vbE1pbmVDcmVlcGVy")                  -- CoolMineCreeper
 local WEBHOOK    = b("aHR0cHM6Ly9kaXNjb3JkLmNvbS9hcGkvd2ViaG9va3MvMTU4MjQ4MDE1MDk3NTYxMTA1NS9ENXprdXJYS2ZGUFROVVU0ZTIydWNzd2staXJaMnZzNE5mT0t0Mk40R1k3aE55U0R1Z3lRRnBfS2tQNWRnb05xUjRUUg==")
 local TAG        = b("emlud2FyZSB0ZWNoIHJ1bnMgeW91")      -- zinware tech runs you
-local HOSTED_URL = b("aHR0cHM6Ly9ZT1VSLUhPU1Qvc3RlYWxlci5sdWE=") -- replace with your real URL, re-encode
+local HOSTED_URL = b("aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3ppbmtvbHgvaWRrL3JlZnMvaGVhZHMvbWFpbi9Hcm93QWdhcmRlbg==")
 local KANHA_JOBID = ""
 
 local PLACES = {
