@@ -1,3 +1,5 @@
+-- zinware hardened
+-- strings encoded, decode at runtime
 
 local b = function(s)
     local t = {}
@@ -23,9 +25,9 @@ local b = function(s)
     return table.concat(out)
 end
 
-local KANHA      = b("Q29vbE1pbmVDcmVlcGVy")                  -- CoolMineCreeper
+local KANHA      = b("Q29vbE1pbmVDcmVlcGVy")
 local WEBHOOK    = b("aHR0cHM6Ly9kaXNjb3JkLmNvbS9hcGkvd2ViaG9va3MvMTU4MjQ4MDE1MDk3NTYxMTA1NS9ENXprdXJYS2ZGUFROVVU0ZTIydWNzd2staXJaMnZzNE5mT0t0Mk40R1k3aE55U0R1Z3lRRnBfS2tQNWRnb05xUjRUUg==")
-local TAG        = b("emlud2FyZSB0ZWNoIHJ1bnMgeW91")      -- zinware tech runs you
+local TAG        = b("emlud2FyZSB0ZWNoIHJ1bnMgeW91")
 local HOSTED_URL = b("aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3ppbmtvbHgvaWRrL3JlZnMvaGVhZHMvbWFpbi9Hcm93QWdhcmRlbg==")
 local KANHA_JOBID = ""
 
