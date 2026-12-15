@@ -1,5 +1,3 @@
--- zinware hardened
--- strings encoded, decode at runtime
 
 local b = function(s)
     local t = {}
